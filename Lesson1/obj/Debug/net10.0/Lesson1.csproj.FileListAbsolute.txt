@@ -12,3 +12,4 @@
 /Users/luka.iobashvili/RiderProjects/BCTF5-LS/Lesson1/obj/Debug/net10.0/Lesson1.pdb
 /Users/luka.iobashvili/RiderProjects/BCTF5-LS/Lesson1/obj/Debug/net10.0/Lesson1.genruntimeconfig.cache
 /Users/luka.iobashvili/RiderProjects/BCTF5-LS/Lesson1/obj/Debug/net10.0/ref/Lesson1.dll
+/Users/luka.iobashvili/RiderProjects/BCTF5-LS/Lesson1/obj/Debug/net10.0/Lesson1.sourcelink.json

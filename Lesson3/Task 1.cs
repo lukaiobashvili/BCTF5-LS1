@@ -1,13 +1,11 @@
 namespace Lesson3;
 
-public class Exercise__3_less
+public static class Task1
 {
-    public static void Main()
+    public static void Run()
     {
-        int age;
-
         Console.WriteLine("Enter your age:");
-        age = int.Parse(Console.ReadLine()!);
+        int age = int.Parse(Console.ReadLine()!);
 
         if (age >= 18)
         {

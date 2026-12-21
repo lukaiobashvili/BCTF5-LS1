@@ -35,7 +35,13 @@
             #endregion registration
             
             
+            Console.WriteLine("Hello");
+            Console.WriteLine("100");
+              
+            String userName =  Console.ReadLine(); //string
             
+            Console.WriteLine(userName);
+
             
             
         }

@@ -1,0 +1,15 @@
+/Users/luka.iobashvili/RiderProjects/BCTF5-LS/Lesson3/obj/Debug/net10.0/Lesson3.GeneratedMSBuildEditorConfig.editorconfig
+/Users/luka.iobashvili/RiderProjects/BCTF5-LS/Lesson3/obj/Debug/net10.0/Lesson3.AssemblyInfoInputs.cache
+/Users/luka.iobashvili/RiderProjects/BCTF5-LS/Lesson3/obj/Debug/net10.0/Lesson3.AssemblyInfo.cs
+/Users/luka.iobashvili/RiderProjects/BCTF5-LS/Lesson3/obj/Debug/net10.0/Lesson3.csproj.CoreCompileInputs.cache
+/Users/luka.iobashvili/RiderProjects/BCTF5-LS/Lesson3/obj/Debug/net10.0/Lesson3.sourcelink.json
+/Users/luka.iobashvili/RiderProjects/BCTF5-LS/Lesson3/bin/Debug/net10.0/Lesson3
+/Users/luka.iobashvili/RiderProjects/BCTF5-LS/Lesson3/bin/Debug/net10.0/Lesson3.deps.json
+/Users/luka.iobashvili/RiderProjects/BCTF5-LS/Lesson3/bin/Debug/net10.0/Lesson3.runtimeconfig.json
+/Users/luka.iobashvili/RiderProjects/BCTF5-LS/Lesson3/bin/Debug/net10.0/Lesson3.dll
+/Users/luka.iobashvili/RiderProjects/BCTF5-LS/Lesson3/bin/Debug/net10.0/Lesson3.pdb
+/Users/luka.iobashvili/RiderProjects/BCTF5-LS/Lesson3/obj/Debug/net10.0/Lesson3.dll
+/Users/luka.iobashvili/RiderProjects/BCTF5-LS/Lesson3/obj/Debug/net10.0/refint/Lesson3.dll
+/Users/luka.iobashvili/RiderProjects/BCTF5-LS/Lesson3/obj/Debug/net10.0/Lesson3.pdb
+/Users/luka.iobashvili/RiderProjects/BCTF5-LS/Lesson3/obj/Debug/net10.0/Lesson3.genruntimeconfig.cache
+/Users/luka.iobashvili/RiderProjects/BCTF5-LS/Lesson3/obj/Debug/net10.0/ref/Lesson3.dll
